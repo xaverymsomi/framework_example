@@ -1,0 +1,125 @@
+<div class="row">
+    <div class="col-md-12 col-lg-12">
+        <div class="panel panel-default">
+            <div class="panel-body">
+                <h5 class="text-center" style="font-size: 1.3em; text-transform: uppercase;"><?php echo $this->form_title; ?></h5>
+                <hr/>
+                <input type="hidden" id="id" name="id" value="" ng-model="form.id" />
+                <div class="row">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="txt_invoice_for" class="col-md-12 col-lg-12">Payment For</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="text" id="txt_invoice_for" placeholder="Enter invoice for" name="txt_invoice_for"  class="form-control"
+                                       ng-class="invoice.txt_invoice_for.$invalid && !invoice.txt_invoice_for.$pristine" ng-model="form.txt_invoice_for" readonly/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="dbl_amount" class="col-md-12 col-lg-12">Invoiced Amount</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="number" id="dbl_amount" placeholder="Enter invoiced amount" name="dbl_amount"  class="form-control"
+                                       ng-class="invoice.dbl_amount.$invalid && !invoice.dbl_amount.$pristine" ng-model="form.dbl_amount" readonly/>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="txt_currency" class="col-md-12 col-lg-12">Currency</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="text" id="txt_currency" placeholder="Enter currency" name="txt_currency"  class="form-control"
+                                       ng-class="invoice.txt_currency.$invalid && !invoice.txt_currency.$pristine" ng-model="form.txt_currency" readonly/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="txt_reference_number" class="col-md-12 col-lg-12">Payment Reference Number</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="text" id="txt_reference_number" placeholder="Enter payment reference number" name="txt_reference_number"  class="form-control"
+                                       ng-class="invoice.txt_reference_number.$invalid && !invoice.txt_reference_number.$pristine" ng-model="form.txt_reference_number" required/>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="txt_receipt_number" class="col-md-12 col-lg-12">Receipt number</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="text" id="txt_receipt_number" placeholder="Enter receipt number" name="txt_receipt_number"  class="form-control"
+                                       ng-class="invoice.txt_receipt_number.$invalid && !invoice.txt_receipt_number.$pristine" ng-model="form.txt_receipt_number" required/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="txt_transaction_number" class="col-md-12 col-lg-12">Transaction number</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="text" id="txt_transaction_number" placeholder="Enter transaction number" name="txt_transaction_number"  class="form-control"
+                                       ng-class="invoice.txt_transaction_number.$invalid && !invoice.txt_transaction_number.$pristine" ng-model="form.txt_transaction_number" required/>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="txt_mobile" class="col-md-12 col-lg-12">Mobile</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="text" id="txt_mobile" placeholder="Enter mobile number" name="txt_mobile"  class="form-control"
+                                       ng-class="invoice.txt_mobile.$invalid && !invoice.txt_mobile.$pristine" ng-model="form.txt_mobile" required/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="dat_paid" class="col-md-12 col-lg-12">Date Paid</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="date" id="dat_paid" placeholder="Enter date paid" name="dat_paid"  class="form-control"
+                                       ng-class="invoice.dat_paid.$invalid && !invoice.dat_paid.$pristine" max="<?php echo date('Y-m-d'); ?>" ng-model="form.dat_paid" required/>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="tim_paid" class="col-md-12 col-lg-12">Time Paid</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="time" id="tim_paid" placeholder="Enter time paid" name="tim_paid"  class="form-control"
+                                       ng-class="invoice.tim_paid.$invalid && !invoice.tim_paid.$pristine" ng-model="form.tim_paid" required/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="form-group">
+                            <label for="opt_mx_payment_provider_id" class="col-md-12 col-lg-12">Payment Provider</label>
+                            <div class="col-md-12 col-lg-12">
+                                <input type="text" id="opt_mx_payment_provider_id" placeholder="Enter payment provider" name="opt_mx_payment_provider_id" class="form-control"
+                                       ng-class="invoice.opt_mx_payment_provider_id.$invalid && !invoice.opt_mx_payment_provider_id.$pristine" ng-model="form.opt_mx_payment_provider_id" required readonly/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12 col-lg-12">
+                        <div class="form-group">
+                            <label for="txt_remarks" class="col-md-12 col-lg-12">Remarks</label>
+                            <div class="col-md-12 col-lg-12">
+                        <textarea id="txt_remarks" rows="3" placeholder="Enter payment remarks" name="txt_remarks" class="form-control"
+                                  ng-class="request.txt_remarks.$invalid && !request.txt_remarks.$pristine" ng-model="form.txt_remarks" required>
+                        </textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

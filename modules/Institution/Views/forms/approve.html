@@ -1,0 +1,52 @@
+<div class="row">
+    <div class="col-md-12 col-lg-12">
+        <div class="panel panel-default">
+            <div class="panel-body">
+                <div class="row">
+                    <div class="col-md-12 col-lg-12">
+                        <div class="panel panel-default">
+                            <div class="panel-body">
+                                <div class="row" style="margin-top: 10px;">
+                                    <div class="col-md-12 col-lg-12">
+                                        <div class="form-group">
+                                            <label for="checkme" class="col-md-12 col-lg-12"></label>
+                                            <div class="col-md-12 col-lg-12">
+                                                <input type="checkbox" id="checkme" name="checkme"
+                                                       ng-class="form.checkme.$invalid && !form.checkme.$pristine"
+                                                       ng-model="form.checkme">
+                                                <strong>
+                                                    <span style="margin-left: 5px; color: red">Check the box to approve institutions details.</span>
+                                                </strong>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <hr>
+                                <div class="row" ng-if="form.checkme">
+                                    <div class="col-md-12 col-lg-12">
+                                        <div class="form-group">
+                                            <label for="txt_remarks" class="col-md-12 col-lg-12">Specify Approval
+                                                Description</label>
+                                            <div class="col-md-12 col-lg-12">
+                            <textarea id="txt_remarks" rows="3" placeholder="Enter a comment" name="txt_remarks"
+                                      class="form-control"
+                                      ng-class="institution.txt_remarks.$invalid && !institution.txt_remarks.$pristine"
+                                      ng-model="form.txt_remarks" required></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+

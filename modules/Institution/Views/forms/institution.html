@@ -1,0 +1,83 @@
+<div class="row">
+    <div class="col-md-12 col-lg-12">
+        <div class="panel panel-default">
+            <div class="panel-body">
+                <hr/>
+                <div class="row">
+                    <div class="col-md-2 col-lg-2"></div>
+                    <div class="col-md-8 col-lg-8">
+                        <div class="panel panel-default">
+                            <div class="panel-body">
+                                <div class="row">
+                                    <div class="col-md-6 col-lg-6">
+                                        <div class = "form-group">
+                                            <label for="txt_name" class="col-md-12 col-lg-12">Institution Name</label>
+                                            <div class="col-md-12 col-lg-12">
+                                                <input type="text" id="txt_name" placeholder="Enter Institution Name" name="txt_name" class="form-control"
+                                                       ng-class="Institution.txt_name.$invalid && !Institution.txt_name.$pristine" ng-model="form.txt_name" required/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-6">
+                                        <div class = "form-group">
+                                            <label for="opt_mx_institution_type_id" class="col-md-12 col-lg-12">Institution Type</label>
+                                            <div class="col-md-12 col-lg-12">
+                                                <select name="opt_mx_institution_type_id"
+                                                        id="opt_mx_institution_type_id" class="form-control"
+                                                        ng-model="form.opt_mx_institution_type_id" required
+                                                        ng-class="business.opt_mx_institution_type_id.$invalid && !business.opt_mx_institution_type_id.$pristine"
+                                                        ng-options="value.id as value.name for (key, value) in dropdowns.opt_mx_institution_type_ids">
+                                                    <option value="">Select Institution type</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 col-lg-6">
+                                        <div class = "form-group">
+                                            <label for="txt_contact_person_name" class="col-md-12 col-lg-12">Contact Person Name</label>
+                                            <div class="col-md-12 col-lg-12">
+                                                <input type="text" id="txt_contact_person_name" placeholder="Enter Contact person name" name="txt_contact_person_name"  class="form-control"
+                                                       ng-class="Institution.txt_contact_person_name.$invalid && !Institution.txt_contact_person_name.$pristine" ng-model="form.txt_contact_person_name" required/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-6">
+                                        <div class = "form-group">
+                                            <label for="txt_contact_email" class="col-md-12 col-lg-12">Contact Person Email</label>
+                                            <div class="col-md-12 col-lg-12">
+                                                <input type="email" id="txt_contact_email" placeholder="Enter Contact person email" name="txt_contact_email"  class="form-control"
+                                                       ng-class="Institution.txt_contact_email.$invalid && !Institution.txt_contact_email.$pristine" ng-model="form.txt_contact_email" required/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 col-lg-6">
+                                        <div class = "form-group">
+                                            <label for="txt_contact_phone" class="col-md-12 col-lg-12">Contact Phone Number</label>
+                                            <div class="col-md-12 col-lg-12">
+                                                <input type="text" id="txt_contact_phone" placeholder="Enter Phone number " name="txt_contact_phone"  class="form-control"
+                                                       ng-class="Institution.txt_contact_phone.$invalid && !Institution.txt_contact_phone.$pristine" ng-model="form.txt_contact_phone" required/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-6">
+                                        <div class = "form-group">
+                                            <label for="txt_contact_phone" class="col-md-12 col-lg-12">Excel Format Example</label>
+                                            <div class="col-md-12 col-lg-12">
+                                                <a href="/uploads/user_template.xlsx" download>Download User Template</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

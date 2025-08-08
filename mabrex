@@ -1,0 +1,9 @@
+#!/usr/bin/env php
+<?php
+
+require __DIR__ . '/bootstrap/app.php'; // Adjust path if needed
+
+use Libs\MabrexConsole;
+
+$kernel = new MabrexConsole();
+$kernel->handle($argv);
